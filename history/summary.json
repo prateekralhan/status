@@ -32,7 +32,7 @@
     "timeDay": 120,
     "timeWeek": 131,
     "timeMonth": 145,
-    "timeYear": 128,
+    "timeYear": 129,
     "dailyMinutesDown": {
       "2026-01-13": 23,
       "2026-03-01": 25
@@ -134,7 +134,7 @@
     "timeDay": 16303,
     "timeWeek": 27004,
     "timeMonth": 29990,
-    "timeYear": 12609,
+    "timeYear": 12627,
     "dailyMinutesDown": {
       "2026-04-03": 124,
       "2026-04-04": 975,
@@ -227,7 +227,7 @@
     "timeDay": 28451,
     "timeWeek": 33338,
     "timeMonth": 32264,
-    "timeYear": 10963,
+    "timeYear": 10982,
     "dailyMinutesDown": {
       "2026-03-06": 358,
       "2026-03-07": 188,
@@ -344,7 +344,7 @@
     "timeDay": 35091,
     "timeWeek": 38389,
     "timeMonth": 36523,
-    "timeYear": 7582,
+    "timeYear": 7594,
     "dailyMinutesDown": {
       "2026-03-07": 28,
       "2026-03-08": 235,
@@ -463,7 +463,7 @@
     "timeDay": 38114,
     "timeWeek": 34275,
     "timeMonth": 23909,
-    "timeYear": 7028,
+    "timeYear": 7040,
     "dailyMinutesDown": {
       "2026-03-07": 352,
       "2026-03-08": 157,
@@ -571,19 +571,19 @@
     "url": "https://chatgpt-beyond-2021.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/chatgpt-beyond-2021.onrender.com.ico",
     "slug": "chat-gpt-beyond-2021",
-    "status": "up",
-    "uptime": "93.90%",
-    "uptimeDay": "83.76%",
-    "uptimeWeek": "92.91%",
+    "status": "down",
+    "uptime": "93.91%",
+    "uptimeDay": "83.67%",
+    "uptimeWeek": "92.90%",
     "uptimeMonth": "96.17%",
-    "uptimeYear": "81.80%",
-    "time": 8882,
-    "timeDay": 5070,
-    "timeWeek": 8798,
-    "timeMonth": 10842,
-    "timeYear": 9590,
+    "uptimeYear": "81.81%",
+    "time": 8881,
+    "timeDay": 3810,
+    "timeWeek": 8001,
+    "timeMonth": 10533,
+    "timeYear": 9589,
     "dailyMinutesDown": {
-      "2026-03-08": 178,
+      "2026-03-08": 124,
       "2026-03-09": 556,
       "2026-04-01": 764,
       "2026-03-31": 1440,
@@ -679,7 +679,8 @@
       "2026-12-11": 187,
       "2026-12-10": 775,
       "2026-12-13": 481,
-      "2026-12-18": 234
+      "2026-12-18": 234,
+      "2026-12-19": 1
     }
   },
   {
@@ -697,7 +698,7 @@
     "timeDay": 26815,
     "timeWeek": 36216,
     "timeMonth": 36683,
-    "timeYear": 18590,
+    "timeYear": 18624,
     "dailyMinutesDown": {
       "2026-03-01": 506,
       "2026-02-28": 1440,
