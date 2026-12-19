@@ -335,19 +335,18 @@
     "url": "https://qrcode-generator.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/qrcode-generator.onrender.com.ico",
     "slug": "qr-code-generator",
-    "status": "up",
-    "uptime": "94.00%",
-    "uptimeDay": "83.87%",
-    "uptimeWeek": "92.94%",
+    "status": "down",
+    "uptime": "94.01%",
+    "uptimeDay": "83.66%",
+    "uptimeWeek": "92.91%",
     "uptimeMonth": "96.18%",
     "uptimeYear": "82.09%",
-    "time": 7071,
-    "timeDay": 34421,
-    "timeWeek": 38289,
-    "timeMonth": 36610,
-    "timeYear": 7676,
+    "time": 6563,
+    "timeDay": 25833,
+    "timeWeek": 34814,
+    "timeMonth": 35566,
+    "timeYear": 7664,
     "dailyMinutesDown": {
-      "2026-03-07": 28,
       "2026-03-08": 235,
       "2026-03-09": 168,
       "2026-04-01": 825,
@@ -446,7 +445,8 @@
       "2026-12-11": 185,
       "2026-12-10": 776,
       "2026-12-13": 479,
-      "2026-12-18": 232
+      "2026-12-18": 232,
+      "2026-12-19": 3
     }
   },
   {
@@ -689,17 +689,17 @@
     "url": "https://prateek-online-resume-render.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/prateek-online-resume-render.onrender.com.ico",
     "slug": "prateek-ralhan-resume",
-    "status": "down",
-    "uptime": "94.03%",
-    "uptimeDay": "83.68%",
-    "uptimeWeek": "97.67%",
-    "uptimeMonth": "97.26%",
-    "uptimeYear": "82.16%",
-    "time": 16241,
-    "timeDay": 18867,
-    "timeWeek": 32100,
-    "timeMonth": 35593,
-    "timeYear": 18625,
+    "status": "up",
+    "uptime": "94.01%",
+    "uptimeDay": "63.75%",
+    "uptimeWeek": "94.82%",
+    "uptimeMonth": "96.61%",
+    "uptimeYear": "82.11%",
+    "time": 16301,
+    "timeDay": 22709,
+    "timeWeek": 32644,
+    "timeMonth": 35664,
+    "timeYear": 18661,
     "dailyMinutesDown": {
       "2026-03-01": 162,
       "2026-03-02": 257,
@@ -805,7 +805,7 @@
       "2026-12-11": 188,
       "2026-12-10": 775,
       "2026-12-18": 234,
-      "2026-12-19": 1
+      "2026-12-19": 288
     }
   }
 ]
