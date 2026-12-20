@@ -335,17 +335,17 @@
     "url": "https://qrcode-generator.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/qrcode-generator.onrender.com.ico",
     "slug": "qr-code-generator",
-    "status": "down",
-    "uptime": "94.01%",
-    "uptimeDay": "89.43%",
-    "uptimeWeek": "95.86%",
-    "uptimeMonth": "95.76%",
-    "uptimeYear": "82.08%",
-    "time": 6695,
-    "timeDay": 37148,
-    "timeWeek": 36657,
-    "timeMonth": 35211,
-    "timeYear": 7823,
+    "status": "up",
+    "uptime": "94.00%",
+    "uptimeDay": "87.33%",
+    "uptimeWeek": "94.08%",
+    "uptimeMonth": "95.35%",
+    "uptimeYear": "82.05%",
+    "time": 6767,
+    "timeDay": 36460,
+    "timeWeek": 37973,
+    "timeMonth": 35699,
+    "timeYear": 7900,
     "dailyMinutesDown": {
       "2026-03-08": 103,
       "2026-03-09": 168,
@@ -447,7 +447,7 @@
       "2026-12-13": 479,
       "2026-12-18": 232,
       "2026-12-19": 182,
-      "2026-12-20": 4
+      "2026-12-20": 182
     }
   },
   {
