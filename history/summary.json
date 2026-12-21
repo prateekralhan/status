@@ -13,7 +13,7 @@
     "time": 137,
     "timeDay": 106,
     "timeWeek": 112,
-    "timeMonth": 138,
+    "timeMonth": 140,
     "timeYear": 138,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 143,
     "timeDay": 241,
     "timeWeek": 149,
-    "timeMonth": 147,
+    "timeMonth": 142,
     "timeYear": 129,
     "dailyMinutesDown": {
       "2026-01-13": 23,
@@ -52,7 +52,7 @@
     "time": 350,
     "timeDay": 293,
     "timeWeek": 316,
-    "timeMonth": 298,
+    "timeMonth": 297,
     "timeYear": 390,
     "dailyMinutesDown": {
       "2026-01-21": 20,
@@ -73,7 +73,7 @@
     "time": 133,
     "timeDay": 162,
     "timeWeek": 115,
-    "timeMonth": 151,
+    "timeMonth": 146,
     "timeYear": 133,
     "dailyMinutesDown": {}
   },
@@ -91,7 +91,7 @@
     "time": 440,
     "timeDay": 335,
     "timeWeek": 267,
-    "timeMonth": 269,
+    "timeMonth": 273,
     "timeYear": 440,
     "dailyMinutesDown": {
       "2026-03-27": 95,
@@ -112,7 +112,7 @@
     "time": 393,
     "timeDay": 331,
     "timeWeek": 274,
-    "timeMonth": 251,
+    "timeMonth": 255,
     "timeYear": 393,
     "dailyMinutesDown": {
       "2026-03-27": 94,
@@ -125,7 +125,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/bangalore-weather-stats.onrender.com.ico",
     "slug": "bangalore-realtime-weather-stats",
     "status": "up",
-    "uptime": "95.58%",
+    "uptime": "95.59%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "94.05%",
     "uptimeMonth": "96.44%",
@@ -133,7 +133,7 @@
     "time": 11643,
     "timeDay": 31311,
     "timeWeek": 25353,
-    "timeMonth": 28351,
+    "timeMonth": 28401,
     "timeYear": 12766,
     "dailyMinutesDown": {
       "2026-04-03": 60,
@@ -227,7 +227,7 @@
     "time": 9805,
     "timeDay": 15313,
     "timeWeek": 32046,
-    "timeMonth": 30852,
+    "timeMonth": 30521,
     "timeYear": 11107,
     "dailyMinutesDown": {
       "2026-03-06": 243,
@@ -345,7 +345,7 @@
     "time": 6834,
     "timeDay": 27850,
     "timeWeek": 36749,
-    "timeMonth": 35354,
+    "timeMonth": 35561,
     "timeYear": 7982,
     "dailyMinutesDown": {
       "2026-03-08": 65,
@@ -457,17 +457,17 @@
     "url": "https://natural-language-2-sql-queries.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/natural-language-2-sql-queries.onrender.com.ico",
     "slug": "natural-language-2-sql-query",
-    "status": "down",
-    "uptime": "94.00%",
-    "uptimeDay": "92.46%",
-    "uptimeWeek": "96.61%",
-    "uptimeMonth": "95.32%",
-    "uptimeYear": "82.03%",
-    "time": 6582,
-    "timeDay": 54,
-    "timeWeek": 29909,
-    "timeMonth": 24600,
-    "timeYear": 7140,
+    "status": "up",
+    "uptime": "93.97%",
+    "uptimeDay": "67.02%",
+    "uptimeWeek": "92.98%",
+    "uptimeMonth": "94.48%",
+    "uptimeYear": "81.96%",
+    "time": 6663,
+    "timeDay": 27295,
+    "timeWeek": 32148,
+    "timeMonth": 24666,
+    "timeYear": 7221,
     "dailyMinutesDown": {
       "2026-03-07": 169,
       "2026-03-08": 157,
@@ -568,7 +568,7 @@
       "2026-12-10": 776,
       "2026-12-13": 480,
       "2026-12-18": 233,
-      "2026-12-21": 109
+      "2026-12-21": 475
     }
   },
   {
@@ -576,17 +576,17 @@
     "url": "https://chatgpt-beyond-2021.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/chatgpt-beyond-2021.onrender.com.ico",
     "slug": "chat-gpt-beyond-2021",
-    "status": "down",
-    "uptime": "93.90%",
-    "uptimeDay": "96.42%",
-    "uptimeWeek": "94.18%",
-    "uptimeMonth": "95.37%",
-    "uptimeYear": "81.74%",
-    "time": 8977,
-    "timeDay": 2176,
-    "timeWeek": 10817,
-    "timeMonth": 10773,
-    "timeYear": 9653,
+    "status": "up",
+    "uptime": "93.88%",
+    "uptimeDay": "70.90%",
+    "uptimeWeek": "90.54%",
+    "uptimeMonth": "94.53%",
+    "uptimeYear": "81.67%",
+    "time": 8987,
+    "timeDay": 4006,
+    "timeWeek": 10592,
+    "timeMonth": 10837,
+    "timeYear": 9650,
     "dailyMinutesDown": {
       "2026-03-08": 103,
       "2026-03-09": 556,
@@ -686,7 +686,7 @@
       "2026-12-13": 481,
       "2026-12-18": 234,
       "2026-12-19": 301,
-      "2026-12-21": 52
+      "2026-12-21": 419
     }
   },
   {
@@ -703,7 +703,7 @@
     "time": 16424,
     "timeDay": 40659,
     "timeWeek": 33338,
-    "timeMonth": 35646,
+    "timeMonth": 36630,
     "timeYear": 18806,
     "dailyMinutesDown": {
       "2026-03-01": 162,
