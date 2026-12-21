@@ -218,17 +218,17 @@
     "url": "https://streamlit-chatgpt-dalle2.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/streamlit-chatgpt-dalle2.onrender.com.ico",
     "slug": "chat-gpt-dall-e",
-    "status": "down",
+    "status": "up",
     "uptime": "94.01%",
-    "uptimeDay": "99.82%",
-    "uptimeWeek": "97.68%",
-    "uptimeMonth": "96.18%",
-    "uptimeYear": "82.09%",
-    "time": 9774,
-    "timeDay": 53,
-    "timeWeek": 32194,
-    "timeMonth": 30860,
-    "timeYear": 11073,
+    "uptimeDay": "96.11%",
+    "uptimeWeek": "97.15%",
+    "uptimeMonth": "96.06%",
+    "uptimeYear": "82.08%",
+    "time": 9805,
+    "timeDay": 15313,
+    "timeWeek": 32046,
+    "timeMonth": 30852,
+    "timeYear": 11107,
     "dailyMinutesDown": {
       "2026-03-06": 243,
       "2026-03-07": 188,
@@ -328,7 +328,7 @@
       "2026-12-10": 776,
       "2026-12-13": 478,
       "2026-12-18": 232,
-      "2026-12-21": 3
+      "2026-12-21": 56
     }
   },
   {
@@ -336,17 +336,17 @@
     "url": "https://qrcode-generator.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/qrcode-generator.onrender.com.ico",
     "slug": "qr-code-generator",
-    "status": "down",
+    "status": "up",
     "uptime": "94.00%",
-    "uptimeDay": "87.16%",
-    "uptimeWeek": "94.06%",
-    "uptimeMonth": "95.35%",
-    "uptimeYear": "82.05%",
-    "time": 6758,
-    "timeDay": 17950,
-    "timeWeek": 35263,
-    "timeMonth": 34784,
-    "timeYear": 7899,
+    "uptimeDay": "83.39%",
+    "uptimeWeek": "93.52%",
+    "uptimeMonth": "95.22%",
+    "uptimeYear": "82.04%",
+    "time": 6834,
+    "timeDay": 27850,
+    "timeWeek": 36749,
+    "timeMonth": 35354,
+    "timeYear": 7982,
     "dailyMinutesDown": {
       "2026-03-08": 65,
       "2026-03-09": 168,
@@ -449,7 +449,7 @@
       "2026-12-18": 232,
       "2026-12-19": 182,
       "2026-12-20": 182,
-      "2026-12-21": 2
+      "2026-12-21": 57
     }
   },
   {
@@ -459,10 +459,10 @@
     "slug": "natural-language-2-sql-query",
     "status": "down",
     "uptime": "94.00%",
-    "uptimeDay": "99.84%",
-    "uptimeWeek": "97.67%",
-    "uptimeMonth": "95.56%",
-    "uptimeYear": "82.05%",
+    "uptimeDay": "95.96%",
+    "uptimeWeek": "97.11%",
+    "uptimeMonth": "95.43%",
+    "uptimeYear": "82.04%",
     "time": 6582,
     "timeDay": 54,
     "timeWeek": 29909,
@@ -568,7 +568,7 @@
       "2026-12-10": 776,
       "2026-12-13": 480,
       "2026-12-18": 233,
-      "2026-12-21": 2
+      "2026-12-21": 58
     }
   },
   {
@@ -576,19 +576,19 @@
     "url": "https://chatgpt-beyond-2021.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/chatgpt-beyond-2021.onrender.com.ico",
     "slug": "chat-gpt-beyond-2021",
-    "status": "up",
+    "status": "down",
     "uptime": "93.90%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.69%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "94.68%",
     "uptimeMonth": "95.48%",
     "uptimeYear": "81.75%",
-    "time": 8978,
-    "timeDay": 4305,
-    "timeWeek": 11715,
-    "timeMonth": 11063,
-    "timeYear": 9668,
+    "time": 8977,
+    "timeDay": 2176,
+    "timeWeek": 10817,
+    "timeMonth": 10773,
+    "timeYear": 9653,
     "dailyMinutesDown": {
-      "2026-03-08": 124,
+      "2026-03-08": 103,
       "2026-03-09": 556,
       "2026-04-01": 764,
       "2026-03-31": 1440,
@@ -685,7 +685,8 @@
       "2026-12-10": 775,
       "2026-12-13": 481,
       "2026-12-18": 234,
-      "2026-12-19": 301
+      "2026-12-19": 301,
+      "2026-12-21": 1
     }
   },
   {
