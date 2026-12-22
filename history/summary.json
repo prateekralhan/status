@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 137,
     "timeDay": 164,
-    "timeWeek": 120,
+    "timeWeek": 114,
     "timeMonth": 139,
     "timeYear": 138,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "99.99%",
     "time": 143,
     "timeDay": 106,
-    "timeWeek": 147,
+    "timeWeek": 144,
     "timeMonth": 140,
     "timeYear": 129,
     "dailyMinutesDown": {
@@ -51,7 +51,7 @@
     "uptimeYear": "99.98%",
     "time": 350,
     "timeDay": 296,
-    "timeWeek": 319,
+    "timeWeek": 309,
     "timeMonth": 300,
     "timeYear": 391,
     "dailyMinutesDown": {
@@ -72,7 +72,7 @@
     "uptimeYear": "100.00%",
     "time": 132,
     "timeDay": 54,
-    "timeWeek": 115,
+    "timeWeek": 110,
     "timeMonth": 143,
     "timeYear": 132,
     "dailyMinutesDown": {}
@@ -90,7 +90,7 @@
     "uptimeYear": "99.96%",
     "time": 439,
     "timeDay": 70,
-    "timeWeek": 253,
+    "timeWeek": 249,
     "timeMonth": 264,
     "timeYear": 439,
     "dailyMinutesDown": {
@@ -111,7 +111,7 @@
     "uptimeYear": "99.96%",
     "time": 392,
     "timeDay": 252,
-    "timeWeek": 275,
+    "timeWeek": 260,
     "timeMonth": 251,
     "timeYear": 392,
     "dailyMinutesDown": {
@@ -132,7 +132,7 @@
     "uptimeYear": "86.73%",
     "time": 11695,
     "timeDay": 13863,
-    "timeWeek": 23257,
+    "timeWeek": 21880,
     "timeMonth": 27282,
     "timeYear": 12789,
     "dailyMinutesDown": {
@@ -218,17 +218,17 @@
     "url": "https://streamlit-chatgpt-dalle2.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/streamlit-chatgpt-dalle2.onrender.com.ico",
     "slug": "chat-gpt-dall-e",
-    "status": "down",
-    "uptime": "94.00%",
-    "uptimeDay": "73.61%",
-    "uptimeWeek": "93.38%",
-    "uptimeMonth": "95.19%",
-    "uptimeYear": "82.03%",
-    "time": 9849,
-    "timeDay": 11286,
-    "timeWeek": 25277,
-    "timeMonth": 28149,
-    "timeYear": 11127,
+    "status": "up",
+    "uptime": "93.98%",
+    "uptimeDay": "57.78%",
+    "uptimeWeek": "90.15%",
+    "uptimeMonth": "94.45%",
+    "uptimeYear": "81.97%",
+    "time": 9886,
+    "timeDay": 20022,
+    "timeWeek": 24021,
+    "timeMonth": 28324,
+    "timeYear": 11168,
     "dailyMinutesDown": {
       "2026-03-06": 126,
       "2026-03-07": 188,
@@ -329,7 +329,7 @@
       "2026-12-13": 478,
       "2026-12-18": 232,
       "2026-12-21": 327,
-      "2026-12-22": 109
+      "2026-12-22": 434
     }
   },
   {
@@ -345,7 +345,7 @@
     "uptimeYear": "81.96%",
     "time": 6970,
     "timeDay": 36921,
-    "timeWeek": 38511,
+    "timeWeek": 37322,
     "timeMonth": 35862,
     "timeYear": 8137,
     "dailyMinutesDown": {
@@ -467,7 +467,7 @@
     "uptimeYear": "81.96%",
     "time": 6737,
     "timeDay": 56515,
-    "timeWeek": 37167,
+    "timeWeek": 40732,
     "timeMonth": 26215,
     "timeYear": 7317,
     "dailyMinutesDown": {
@@ -586,7 +586,7 @@
     "uptimeYear": "81.59%",
     "time": 9008,
     "timeDay": 5539,
-    "timeWeek": 8975,
+    "timeWeek": 8488,
     "timeMonth": 10054,
     "timeYear": 9644,
     "dailyMinutesDown": {
@@ -699,13 +699,13 @@
     "slug": "prateek-ralhan-resume",
     "status": "up",
     "uptime": "94.01%",
-    "uptimeDay": "73.92%",
+    "uptimeDay": "80.41%",
     "uptimeWeek": "91.10%",
     "uptimeMonth": "95.75%",
     "uptimeYear": "82.05%",
     "time": 16550,
-    "timeDay": 26928,
-    "timeWeek": 31310,
+    "timeDay": 40376,
+    "timeWeek": 30444,
     "timeMonth": 35771,
     "timeYear": 18885,
     "dailyMinutesDown": {
