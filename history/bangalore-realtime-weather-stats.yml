@@ -1,7 +1,7 @@
 url: https://bangalore-weather-stats.onrender.com/
-status: down
-code: 429
-responseTime: 57
-lastUpdated: 2026-12-23T14:46:06.074Z
+status: up
+code: 200
+responseTime: 30226
+lastUpdated: 2026-12-24T00:21:54.483Z
 startTime: 2023-12-24T19:55:48.336Z
 generator: Upptime <https://github.com/upptime/upptime>
