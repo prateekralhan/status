@@ -13,7 +13,7 @@
     "time": 136,
     "timeDay": 134,
     "timeWeek": 127,
-    "timeMonth": 136,
+    "timeMonth": 131,
     "timeYear": 138,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 143,
     "timeDay": 104,
     "timeWeek": 130,
-    "timeMonth": 132,
+    "timeMonth": 133,
     "timeYear": 129,
     "dailyMinutesDown": {
       "2026-01-13": 23,
@@ -52,7 +52,7 @@
     "time": 349,
     "timeDay": 383,
     "timeWeek": 297,
-    "timeMonth": 297,
+    "timeMonth": 299,
     "timeYear": 391,
     "dailyMinutesDown": {
       "2026-01-21": 20,
@@ -73,7 +73,7 @@
     "time": 132,
     "timeDay": 127,
     "timeWeek": 125,
-    "timeMonth": 134,
+    "timeMonth": 130,
     "timeYear": 132,
     "dailyMinutesDown": {}
   },
@@ -91,7 +91,7 @@
     "time": 434,
     "timeDay": 146,
     "timeWeek": 183,
-    "timeMonth": 249,
+    "timeMonth": 247,
     "timeYear": 434,
     "dailyMinutesDown": {
       "2026-03-27": 95,
@@ -112,7 +112,7 @@
     "time": 389,
     "timeDay": 187,
     "timeWeek": 253,
-    "timeMonth": 248,
+    "timeMonth": 244,
     "timeYear": 389,
     "dailyMinutesDown": {
       "2026-03-27": 94,
@@ -124,19 +124,19 @@
     "url": "https://bangalore-weather-stats.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/bangalore-weather-stats.onrender.com.ico",
     "slug": "bangalore-realtime-weather-stats",
-    "status": "up",
+    "status": "down",
     "uptime": "95.56%",
-    "uptimeDay": "82.28%",
-    "uptimeWeek": "88.04%",
-    "uptimeMonth": "93.69%",
-    "uptimeYear": "86.63%",
-    "time": 11913,
-    "timeDay": 6544,
-    "timeWeek": 17303,
-    "timeMonth": 23810,
-    "timeYear": 12940,
+    "uptimeDay": "81.85%",
+    "uptimeWeek": "87.97%",
+    "uptimeMonth": "93.67%",
+    "uptimeYear": "86.65%",
+    "time": 11912,
+    "timeDay": 5243,
+    "timeWeek": 16152,
+    "timeMonth": 23411,
+    "timeYear": 12921,
     "dailyMinutesDown": {
-      "2026-04-04": 634,
+      "2026-04-04": 569,
       "2026-04-05": 984,
       "2026-04-06": 800,
       "2026-04-07": 733,
@@ -213,7 +213,8 @@
       "2026-12-22": 375,
       "2026-12-24": 22,
       "2026-12-23": 554,
-      "2026-12-26": 255
+      "2026-12-26": 255,
+      "2026-12-27": 6
     }
   },
   {
@@ -230,7 +231,7 @@
     "time": 10141,
     "timeDay": 10717,
     "timeWeek": 20527,
-    "timeMonth": 26990,
+    "timeMonth": 26858,
     "timeYear": 11475,
     "dailyMinutesDown": {
       "2026-03-07": 188,
@@ -351,7 +352,7 @@
     "time": 7100,
     "timeDay": 532,
     "timeWeek": 25581,
-    "timeMonth": 33541,
+    "timeMonth": 32937,
     "timeYear": 8332,
     "dailyMinutesDown": {
       "2026-03-08": 22,
@@ -474,7 +475,7 @@
     "time": 6914,
     "timeDay": 1014,
     "timeWeek": 24970,
-    "timeMonth": 26111,
+    "timeMonth": 26730,
     "timeYear": 7554,
     "dailyMinutesDown": {
       "2026-03-07": 92,
@@ -595,7 +596,7 @@
     "time": 8423,
     "timeDay": 1042,
     "timeWeek": 5153,
-    "timeMonth": 8927,
+    "timeMonth": 8848,
     "timeYear": 9671,
     "dailyMinutesDown": {
       "2026-03-08": 30,
@@ -715,7 +716,7 @@
     "time": 16879,
     "timeDay": 12947,
     "timeWeek": 25970,
-    "timeMonth": 32143,
+    "timeMonth": 32012,
     "timeYear": 19167,
     "dailyMinutesDown": {
       "2026-03-02": 172,
