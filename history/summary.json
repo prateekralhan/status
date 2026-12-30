@@ -53,7 +53,7 @@
     "timeDay": 286,
     "timeWeek": 315,
     "timeMonth": 302,
-    "timeYear": 392,
+    "timeYear": 393,
     "dailyMinutesDown": {
       "2026-01-21": 20,
       "2026-06-07": 70
@@ -134,7 +134,7 @@
     "timeDay": 20575,
     "timeWeek": 19594,
     "timeMonth": 23650,
-    "timeYear": 13092,
+    "timeYear": 13111,
     "dailyMinutesDown": {
       "2026-04-04": 58,
       "2026-04-05": 984,
@@ -227,14 +227,14 @@
     "status": "up",
     "uptime": "93.95%",
     "uptimeDay": "68.92%",
-    "uptimeWeek": "85.44%",
+    "uptimeWeek": "86.48%",
     "uptimeMonth": "91.34%",
     "uptimeYear": "81.75%",
     "time": 10230,
     "timeDay": 20461,
-    "timeWeek": 23612,
+    "timeWeek": 22800,
     "timeMonth": 25667,
-    "timeYear": 11572,
+    "timeYear": 11590,
     "dailyMinutesDown": {
       "2026-03-07": 113,
       "2026-03-08": 236,
@@ -356,7 +356,7 @@
     "timeDay": 54778,
     "timeWeek": 22911,
     "timeMonth": 31672,
-    "timeYear": 8494,
+    "timeYear": 8506,
     "dailyMinutesDown": {
       "2026-03-09": 168,
       "2026-04-01": 825,
@@ -479,7 +479,7 @@
     "timeDay": 29810,
     "timeWeek": 19458,
     "timeMonth": 24253,
-    "timeYear": 7646,
+    "timeYear": 7658,
     "dailyMinutesDown": {
       "2026-03-07": 20,
       "2026-03-08": 157,
@@ -602,7 +602,7 @@
     "timeDay": 4164,
     "timeWeek": 4793,
     "timeMonth": 8447,
-    "timeYear": 9669,
+    "timeYear": 9683,
     "dailyMinutesDown": {
       "2026-03-09": 556,
       "2026-04-01": 764,
@@ -712,17 +712,17 @@
     "url": "https://prateek-online-resume-render.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/prateek-online-resume-render.onrender.com.ico",
     "slug": "prateek-ralhan-resume",
-    "status": "down",
-    "uptime": "93.98%",
-    "uptimeDay": "70.08%",
-    "uptimeWeek": "86.28%",
-    "uptimeMonth": "92.60%",
-    "uptimeYear": "81.84%",
-    "time": 16935,
-    "timeDay": 13763,
-    "timeWeek": 23366,
-    "timeMonth": 30630,
-    "timeYear": 19247,
+    "status": "up",
+    "uptime": "93.96%",
+    "uptimeDay": "47.94%",
+    "uptimeWeek": "83.12%",
+    "uptimeMonth": "91.87%",
+    "uptimeYear": "81.78%",
+    "time": 16989,
+    "timeDay": 19013,
+    "timeWeek": 24079,
+    "timeMonth": 30720,
+    "timeYear": 19310,
     "dailyMinutesDown": {
       "2026-03-02": 76,
       "2026-03-03": 391,
@@ -833,7 +833,8 @@
       "2026-12-23": 453,
       "2026-12-26": 385,
       "2026-12-25": 114,
-      "2026-12-29": 431
+      "2026-12-29": 715,
+      "2026-12-30": 35
     }
   }
 ]
