@@ -471,19 +471,18 @@
     "url": "https://natural-language-2-sql-queries.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/natural-language-2-sql-queries.onrender.com.ico",
     "slug": "natural-language-2-sql-query",
-    "status": "up",
+    "status": "down",
     "uptime": "93.98%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.14%",
-    "uptimeMonth": "92.94%",
-    "uptimeYear": "81.81%",
-    "time": 7126,
-    "timeDay": 54274,
-    "timeWeek": 18359,
-    "timeMonth": 26363,
-    "timeYear": 7834,
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "95.12%",
+    "uptimeMonth": "92.93%",
+    "uptimeYear": "81.82%",
+    "time": 7125,
+    "timeDay": 27157,
+    "timeWeek": 16694,
+    "timeMonth": 25737,
+    "timeYear": 7820,
     "dailyMinutesDown": {
-      "2026-03-07": 20,
       "2026-03-08": 157,
       "2026-03-09": 426,
       "2026-04-01": 769,
@@ -586,7 +585,8 @@
       "2026-12-23": 453,
       "2026-12-26": 42,
       "2026-12-28": 19,
-      "2026-12-29": 430
+      "2026-12-29": 430,
+      "2026-12-31": 2
     }
   },
   {
@@ -594,17 +594,17 @@
     "url": "https://chatgpt-beyond-2021.onrender.com/",
     "icon": "https://icons.duckduckgo.com/ip3/chatgpt-beyond-2021.onrender.com.ico",
     "slug": "chat-gpt-beyond-2021",
-    "status": "down",
-    "uptime": "93.87%",
-    "uptimeDay": "65.74%",
-    "uptimeWeek": "92.62%",
-    "uptimeMonth": "91.46%",
-    "uptimeYear": "81.46%",
-    "time": 8452,
-    "timeDay": 4325,
-    "timeWeek": 5083,
-    "timeMonth": 8235,
-    "timeYear": 9676,
+    "status": "up",
+    "uptime": "93.85%",
+    "uptimeDay": "42.71%",
+    "uptimeWeek": "91.35%",
+    "uptimeMonth": "90.70%",
+    "uptimeYear": "81.40%",
+    "time": 8464,
+    "timeDay": 9891,
+    "timeWeek": 6359,
+    "timeMonth": 8513,
+    "timeYear": 9693,
     "dailyMinutesDown": {
       "2026-03-09": 412,
       "2026-04-01": 764,
@@ -707,7 +707,7 @@
       "2026-12-22": 455,
       "2026-12-24": 350,
       "2026-12-29": 47,
-      "2026-12-31": 493
+      "2026-12-31": 825
     }
   },
   {
@@ -716,11 +716,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/prateek-online-resume-render.onrender.com.ico",
     "slug": "prateek-ralhan-resume",
     "status": "down",
-    "uptime": "93.97%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "87.61%",
-    "uptimeMonth": "91.87%",
-    "uptimeYear": "81.79%",
+    "uptime": "93.95%",
+    "uptimeDay": "76.86%",
+    "uptimeWeek": "84.31%",
+    "uptimeMonth": "91.11%",
+    "uptimeYear": "81.73%",
     "time": 17061,
     "timeDay": 18751,
     "timeWeek": 23201,
@@ -838,7 +838,7 @@
       "2026-12-25": 114,
       "2026-12-29": 715,
       "2026-12-30": 35,
-      "2026-12-31": 1
+      "2026-12-31": 333
     }
   }
 ]
