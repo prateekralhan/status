@@ -134,7 +134,7 @@
     "timeDay": 17876,
     "timeWeek": 18783,
     "timeMonth": 23208,
-    "timeYear": 13374,
+    "timeYear": 13389,
     "dailyMinutesDown": {
       "2026-04-05": 984,
       "2026-04-06": 800,
@@ -350,7 +350,7 @@
     "slug": "qr-code-generator",
     "status": "up",
     "uptime": "93.93%",
-    "uptimeDay": "72.93%",
+    "uptimeDay": "76.46%",
     "uptimeWeek": "85.86%",
     "uptimeMonth": "89.90%",
     "uptimeYear": "81.64%",
@@ -475,9 +475,9 @@
     "slug": "natural-language-2-sql-query",
     "status": "down",
     "uptime": "93.97%",
-    "uptimeDay": "99.84%",
-    "uptimeWeek": "92.28%",
-    "uptimeMonth": "92.19%",
+    "uptimeDay": "96.31%",
+    "uptimeWeek": "91.78%",
+    "uptimeMonth": "92.07%",
     "uptimeYear": "81.76%",
     "time": 7286,
     "timeDay": 27637,
@@ -590,7 +590,7 @@
       "2026-12-29": 430,
       "2027-01-01": 215,
       "2026-12-31": 112,
-      "2027-01-02": 2
+      "2027-01-02": 53
     }
   },
   {
@@ -600,7 +600,7 @@
     "slug": "chat-gpt-beyond-2021",
     "status": "up",
     "uptime": "93.83%",
-    "uptimeDay": "72.79%",
+    "uptimeDay": "76.32%",
     "uptimeWeek": "87.40%",
     "uptimeMonth": "89.79%",
     "uptimeYear": "81.34%",
@@ -608,7 +608,7 @@
     "timeDay": 6322,
     "timeWeek": 5383,
     "timeMonth": 8292,
-    "timeYear": 9793,
+    "timeYear": 9773,
     "dailyMinutesDown": {
       "2026-03-09": 358,
       "2026-04-01": 764,
@@ -722,15 +722,15 @@
     "slug": "prateek-ralhan-resume",
     "status": "down",
     "uptime": "93.94%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "84.03%",
-    "uptimeMonth": "90.49%",
-    "uptimeYear": "81.68%",
+    "uptimeDay": "96.42%",
+    "uptimeWeek": "83.52%",
+    "uptimeMonth": "90.37%",
+    "uptimeYear": "81.67%",
     "time": 17214,
     "timeDay": 28390,
     "timeWeek": 24320,
     "timeMonth": 30123,
-    "timeYear": 19612,
+    "timeYear": 19608,
     "dailyMinutesDown": {
       "2026-03-03": 391,
       "2026-03-04": 228,
@@ -844,7 +844,7 @@
       "2026-12-30": 35,
       "2027-01-01": 162,
       "2026-12-31": 443,
-      "2027-01-02": 1
+      "2027-01-02": 51
     }
   }
 ]
